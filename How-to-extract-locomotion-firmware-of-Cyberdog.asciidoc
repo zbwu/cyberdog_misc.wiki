@@ -1,5 +1,3 @@
-# How to extract locomotion firmware of Cyberdog
-
 1. Copy the following files to a aarch64 host(afptool aarch64 only)
 * [MR813]/usr/bin/afptool
 * [MR813]/etc/publickey.pem
