@@ -1,4 +1,4 @@
-1. Copy the following files to a aarch64 host(afptool aarch64 only)
+1. Copy the following files to a aarch64 host (afptool aarch64 only)
 * [MR813]/usr/bin/afptool
 * [MR813]/etc/publickey.pem
 * [MR813]/etc/OTA_Key_pub.pem
